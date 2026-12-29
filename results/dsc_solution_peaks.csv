@@ -1,0 +1,7 @@
+sheet,trace,internal_title,heat_flow_channel,sampled_peak_C,excursion_mW,alternative_linear_baseline_peak_C
+native lyso,native 1,LC native lysozyme x2 16feb18,HeatFlow 2 |s |sc(mW),72.994785,0.24277899999999986,73.257573
+native 2,native 2,LC native lysozyme x2 15feb18,HeatFlow 1 |s |sc(mW),72.97335,0.2763629999999999,72.97335
+native 3,native 3,LC native lysozyme x2 15feb18,HeatFlow 2 |s |sc(mW),72.97335,0.22902500000000003,73.237427
+1.20 released,released 1:20,LC 1.100 1.20 released lysozyme 06mar18,HeatFlow 2 |s |sc(mW),73.292651,0.10236800000000013,73.030553
+1.50 released,released 1:50,LC 1.20 1.50 released lysozyme 06mar18,HeatFlow 2 |s |sc(mW),73.021875,0.15915400000000002,72.758142
+1.100 released ,released 1:100,LC 1.100 released 1.100 ensilicated lysozyme 20feb18,HeatFlow 1 |s |sc(mW),72.770787,0.08454899999999987,72.770787

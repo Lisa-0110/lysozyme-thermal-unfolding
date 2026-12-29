@@ -1,0 +1,7 @@
+condition,run,archive_path,wavelengths,temperatures,min_temp_C,max_temp_C,export_warning
+native,001,Data Archive/Supplementary Figures/Figure S1 - CD Spectra Lysozyme Unfolding/CD spectra/native/001_Native_Lysozyme_ramp.csv,76,21,60.0,80.0,True
+native,002,Data Archive/Supplementary Figures/Figure S1 - CD Spectra Lysozyme Unfolding/CD spectra/native/002_Native_Lysozyme_ramp.csv,76,21,60.0,80.0,True
+native,003,Data Archive/Supplementary Figures/Figure S1 - CD Spectra Lysozyme Unfolding/CD spectra/native/003_Native_Lysozyme_ramp.csv,76,21,60.0,80.0,True
+released,001,Data Archive/Supplementary Figures/Figure S1 - CD Spectra Lysozyme Unfolding/CD spectra/released/001_released_lysozyme_ramp.csv,76,21,60.0,80.0,True
+released,002,Data Archive/Supplementary Figures/Figure S1 - CD Spectra Lysozyme Unfolding/CD spectra/released/002_released_lysozyme_ramp.csv.csv,76,21,60.0,80.0,True
+released,003,Data Archive/Supplementary Figures/Figure S1 - CD Spectra Lysozyme Unfolding/CD spectra/released/003_released_lysozyme_ramp.csv.csv,76,21,60.0,80.0,True
